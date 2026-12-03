@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research datasets
+data/raw/
+data/processed/
+
+# Python environment
+.venv/
+__pycache__/
+
+# Experiment logs
+logs/

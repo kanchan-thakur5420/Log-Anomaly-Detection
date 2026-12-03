@@ -1,0 +1,2 @@
+TotalSessions,EventFeatures,EventTemplates,NormalSessions,AnomalySessions,AnomalyPercentage,MissingEventValues,DuplicateRows,DuplicateBlockIds,DuplicateLabelBlockIds,UnmatchedBlockIds,LabelMismatches,NegativeEventValues,NonIntegerEventCounts,RepeatedFeaturePatterns,ZeroEventSessions,TotalEventOccurrences,AverageSessionLength
+575061,29,29,558223,16838,2.9280371995318757,0,0,0,0,0,0,0,0,574472,0,11175629,19.433814847468355

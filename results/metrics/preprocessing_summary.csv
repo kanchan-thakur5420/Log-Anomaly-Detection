@@ -1,0 +1,2 @@
+TotalSessions,OriginalFeatures,RemovedConstantFeatures,FinalFeatures,NormalSessions,AnomalySessions,UniqueRawPatterns,UniqueNormalizedPatterns,ConflictingRawPatterns,SessionsWithConflictingPatterns,MinimumSessionLength,MaximumSessionLength,AverageSessionLength
+575061,29,E22,28,558223,16838,589,589,9,550,2,298,19.433814847468355
